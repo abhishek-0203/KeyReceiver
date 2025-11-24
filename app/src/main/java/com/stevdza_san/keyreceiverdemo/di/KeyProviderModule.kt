@@ -11,7 +11,8 @@ import okhttp3.MediaType.Companion.toMediaType
 import retrofit2.Retrofit
 import javax.inject.Singleton
 
-private const val BASE_URL = "http://10.0.2.2:8080"
+//private const val BASE_URL = "http://10.0.2.2:8080"
+private const val BASE_URL = "http://192.168.1.5:8080"
 
 @Module
 @InstallIn(SingletonComponent::class)
